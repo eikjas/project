@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1 id="a">HEAD OF PAGE</h1>
+    <button id="mybutton">over me</button>
+    <script>
+        function  handleclick() {
+            alert("you clicked");
+            
+        }
+        function handlemouseover() {
+            alert("mouse over");
+            
+        }
+        function handlemouseout() {
+            console.log("mouse out of the button!");
+            
+        }
+        function handlepageload() {
+            console.log("page is fully loaded");
+            
+        }
+        let a=document.getElementById("a");
+        let mybutton=document.getElementById("mybutton");
+        a.addEventListener("click",handleclick);
+    </script>
+    
+</body>
+</html>
